@@ -1,0 +1,6 @@
+region           = "us-east-1"
+project_name     = "rutasur-logistica"
+student_initials = "gi"
+ambiente         = "dev"
+vpc_cidr         = "10.30.0.0/16"
+instance_type    = "t3.micro"
